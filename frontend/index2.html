@@ -1,0 +1,55 @@
+<!-- teste
+ Abrir uma tag que é html, div (divisão), p = paragrafo, cliente ve body, style sheet -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Minha primeira página</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> <!-- O que os clientes conseguem ver, conteúdo do documento-->
+    <header> <!-- h1 define "tamanho", então h1 é grande, h2 normal...-->
+        <h1> Bem-vindo! </h1>
+        <p> Esta é minha primeira página web. </p>
+    </header>
+
+    <main> <!-- Serve para destacar o código principal da página-->
+        <h2> Dados de Cadastro </h2>
+        
+        <div> <!--Divisão, Label é o nome do "tópico" ou título
+             Tipo tem a caixa de texto embaixo e em cima é o "Nome";
+             For: Vai ler o título do campo (Acessibilidade!);
+             Type: formato, id: identidade;
+             Required: Exige algo (senão, se torna opcional);
+             "<br>" significa break, quebrar linha!-->
+            <p>
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" required><br>
+            </p>
+
+             <p>
+                <label for="sobrenome">Sobrenome:</label><br>
+                <input type="text" id="sobrenome" required><br>
+            </p>
+
+             <p>
+                <label for="data">Data de nascimento:</label><br>
+                <input type="date" id="data" required><br>
+            </p>
+
+             <button type = "submit" >Enviar</button>
+
+        </div>
+    </main>
+        
+     <footer>
+         <p>© 2026 Minha marca</p>
+    </footer>
+
+
+</body>
+
+</html>

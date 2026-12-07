@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Cadastro de Produto </title>
+    <link rel="stylesheet" href="C:\Users\AULA\Desktop\Full-Stack---Aprendizado\css\login.css">
+
+</head>
+<header>
+    <div class="center-title"> 
+    <h2> Cadastro de Produto </h2>
+    </div>
+</header>
+
+<main>
+    <div class="center-title">
+    <img src="C:\Users\AULA\Desktop\Full-Stack---Aprendizado\img\prata.png" alt="Logo da empresa" height="200" width="200">
+    <!-- Se não estiver detecando a imagem (img/nome.png), 
+     use ../img/nome.png-->
+        </div>
+
+    <div class="center-title"> 
+           <h2> Dados de Cadastro </h2>
+    </div>
+
+    <fieldset>
+        <div>
+            <label for="Nome do produto"> Nome do produto </label> <br>
+            <input type="text" maxlength="80" id="text" placeholder="Ex: Caderno universitário" required>
+
+            <!-- maxlenght - O limite de caracteres é 80 -->
+        </div>
+
+        <br>
+
+        <div>
+            <label for="Categoria"> Categoria </label> <br>
+            <select id="Categoria" name="Categoria">
+                <option value=""> Selecione uma categoria </option>
+                <option value="Alimentos"> Alimentos </option>
+                <option value="Eletrônicos"> Eletrônicos </option>
+                <option value="Informática"> Informática </option>
+                <option value="Limpeza"> Limpeza </option>
+                <option value="Outro"> Outros </option>
+                <!-- Com options, é possível criar uma tabela que escolha uma alternativa-->
+            </select>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="Preço (R$)"> Preço (R$) </label> <br>
+            <input type="number" min="0" step="0.01" id="number" required>
+            <!-- Agora sobe de 0.01 e o mínimo é zero, por causa do "min"-->
+        </div>
+
+        <br>
+
+        <div>
+            <label for="data"> Data de nascimento </label> <br>
+            <input type="date" id="data" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="Quantidade em Estoque"> Quantidade em estoque</label> <br>
+            <input type="number" min="0" id="number" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="Descrição (opcional)"> Descrição (opcional) </label> <br>
+            <input type="text" maxlength="350" id="text">
+        </div>
+
+    </fieldset>
+
+    <br>
+    <button onclick="window.location.href='cadastronovo.html'"> Cadastrar produto </button>
+    <!-- Esse aqui transfere para outra página-->
+    <button type="submit"> Salvar </button>
+    <!-- Esse aqui tem o link para outra página, como "âncora"-->
+</main>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Login </title>
+    <link rel="style-sheet" href="C:\Users\AULA\Desktop\Full-Stack---Aprendizado\css\usuario.css">
+</head>
+
+<body>
+    <header>
+        <h1> Login do Usuário </h1>
+        <p> Faça o seu cadastro informando seu email e sua senha para entrar! </p>
+    </header>
+
+    <main>
+        <fieldset>
+            <legend> Dados de Acesso </legend>
+
+            <div>
+                <label for="Nome"> Email do Usuário: </label> <br>
+                <input type="text" id="Nome do Usuário" required placeholder="aluno@exemplo.com" autocomplete="username"
+                    required>
+            </div>
+            <p> </p>
+            <div>
+                <label for="Senha"> Senha: </label> <br>
+                <input type="password" id="Senha" required>
+            </div>
+
+        </fieldset>
+
+        <div>
+            <label for="Recuperar senha"> Esqueci minha senha: </label> <br>
+            <button onclick="window.location.href='recuperar_senha.html'"> Recuperar minha Senha </button>
+
+            <br> 
+            <br>
+
+            <button type="submit"> Confirmar </button>
+        </div>
+
+    </main>
+
+</body>
+
+<footer>
+    <p> Empresa 2026 </p>
+</footer>
+
+</html>

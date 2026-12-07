@@ -1,0 +1,34 @@
+body{
+    font-family:Georgia, Times New Roman, 'Times', serif;
+    margin: 0;
+    padding: 0;
+}
+
+header{ 
+    background-color: #BCCCD6;
+    padding: 20px;
+    color:white
+}
+
+.center-title {
+    text-align: center;
+}
+
+fieldset {
+    background-color: rgba(108, 143, 131, 0.897);
+    border-color: rgba(6, 78, 59, 0.897);
+    border-radius: 15px;
+}
+
+input[type="text"], 
+input[type="number"] {
+
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 4px solid #F4FBF8;
+    border-radius: 20px;
+    border-color: #0B6E53;   
+}
+main{
+    background-color: #BCCCD6;
+}
