@@ -1,0 +1,20 @@
+body{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(189, 243, 243);
+}
+
+header{
+    background-color: antiquewhite;
+    padding: 20px;
+    color: aqua;
+}
+
+main{
+
+
+}
+    .center-title{
+        text-align: center;
+}
